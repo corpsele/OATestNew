@@ -1,0 +1,1 @@
+javac -Xlint:unchecked -cp javax.json-1.1.4.jar:selenium-common-2.0a1.jar:client-combined-3.5.0-nodeps.jar -d src -encoding UTF8 ./src/com/company/Main.java ./src/com/company/TimerManager.java ./src/com/company/NFDFlightDataTimerTask.java ./src/com/company/TimerDoneCallBack.java

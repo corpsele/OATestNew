@@ -1,0 +1,2 @@
+javac -Xlint:unchecked -cp "C:\Program Files\Java\jdk1.8.0_181\lib\client-combined-3.5.0-nodeps.jar;D:\soft\OATest\javax.json-1.1.4.jar;" -d D:\New -encoding UTF8 D:\soft\OATest\src\com\company\Main.java D:\soft\OATest\src\com\company\TimerManager.java D:\soft\OATest\src\com\company\NFDFlightDataTimerTask.java D:\soft\OATest\src\com\company\TimerDoneCallBack.java
+pause
